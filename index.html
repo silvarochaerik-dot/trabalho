@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineCentral - O Seu Portal de Filmes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Cine<span>Central</span></a>
+            
+            <div class="search-box">
+                <input 
+                    type="search" 
+                    id="searchInput" 
+                    placeholder="Pesquisar filme ou gênero..." 
+                    aria-label="Pesquisar filmes"
+                    autocomplete="off"
+                >
+            </div>
+
+            <nav class="nav-links">
+                <a href="#catalogo">Catálogo</a>
+                <button id="themeToggle" class="btn-theme" type="button">🌙 Modo Escuro</button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">🔥 Destaque do Mês</span>
+            <h1>Duna: Parte 2</h1>
+            <p>Paul Atreides une-se a Chani e aos Fremen enquanto busca vingança contra os conspiradores que destruíram a sua família.</p>
+        </div>
+    </section>
+
+    <main class="container" id="catalogo">
+        
+        <div class="filter-section">
+            <h2 class="section-title">🎬 Explorar Catálogo</h2>
+            <div class="category-buttons">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="acao">Ação</button>
+                <button class="filter-btn" data-category="sci-fi">Sci-Fi</button>
+                <button class="filter-btn" data-category="drama">Drama</button>
+                <button class="filter-btn" data-category="animacao">Animação</button>
+            </div>
+        </div>
+
+        <div class="movies-grid" id="moviesGrid">
+            
+            <article class="movie-card" data-title="interstellar interestelar" data-genre="sci-fi drama" data-category="sci-fi">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=600&q=80" alt="Interstellar" class="card-img" loading="lazy">
+                    <button class="like-btn" type="button" title="Curtir">❤️ <span class="like-count">342</span></button>
+                </div>
+                <div class="card-body">
+                    <span class="genre-tag">Sci-Fi / Drama</span>
+                    <h3>Interstellar</h3>
+                    <p>Uma equipa de exploradores viaja através de um buraco de minhoca no espaço para garantir a sobrevivência da humanidade.</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-title="batman o cavaleiro das trevas dark knight" data-genre="acao policial drama" data-category="acao">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=600&q=80" alt="Batman" class="card-img" loading="lazy">
+                    <button class="like-btn" type="button" title="Curtir">❤️ <span class="like-count">512</span></button>
+                </div>
+                <div class="card-body">
+                    <span class="genre-tag">Ação / Policial</span>
+                    <h3>O Cavaleiro das Trevas</h3>
+                    <p>Batman enfrenta o caos instalado em Gotham City por um criminoso sádico e imprevisível conhecido como Coringa.</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-title="spider man homem aranha aranhaverso" data-genre="animacao acao sci-fi" data-category="animacao">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1635805737707-575885ab0820?auto=format&fit=crop&w=600&q=80" alt="Homem Aranha" class="card-img" loading="lazy">
+                    <button class="like-btn" type="button" title="Curtir">❤️ <span class="like-count">420</span></button>
+                </div>
+                <div class="card-body">
+                    <span class="genre-tag">Animação / Ação</span>
+                    <h3>Aranhaverso</h3>
+                    <p>Miles Morales é transportado através do Multiverso, onde encontra uma equipa de Pessoas-Aranha encarregadas de proteger a sua existência.</p>
+                </div>
+            </article>
+
+            <article class="movie-card" data-title="gladiador gladiator" data-genre="acao drama historia" data-category="drama">
+                <div class="card-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=600&q=80" alt="Gladiador" class="card-img" loading="lazy">
+                    <button class="like-btn" type="button" title="Curtir">❤️ <span class="like-count">195</span></button>
+                </div>
+                <div class="card-body">
+                    <span class="genre-tag">Ação / Drama</span>
+                    <h3>Gladiador</h3>
+                    <p>Um ex-general romano busca vingança contra o imperador corrupto que assassinou a sua família e o condenou à escravidão.</p>
+                </div>
+            </article>
+
+        </div>
+
+        <div id="noResults" class="no-results hidden">
+            🔍 Nenhum filme encontrado com esses critérios.
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 CineCentral. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
